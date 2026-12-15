@@ -1,0 +1,259 @@
+[
+  {
+    "poNumber": "PO-LT-0001",
+    "supplierId": "SUP-LT-01",
+    "orderDate": "2026-10-01",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "FLR-ATA-10",
+        "description": "Chakki atta, 10 kg bag",
+        "unit": "bag",
+        "quantity": 120,
+        "unitPrice": 1480
+      },
+      {
+        "sku": "FLR-MDA-50",
+        "description": "Maida, 50 kg bag",
+        "unit": "bag",
+        "quantity": 20,
+        "unitPrice": 6900
+      }
+    ],
+    "total": 315600
+  },
+  {
+    "poNumber": "PO-LT-0002",
+    "supplierId": "SUP-LT-02",
+    "orderDate": "2026-10-03",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "TEA-BLK-950",
+        "description": "Black tea, 950 g",
+        "unit": "pack",
+        "quantity": 48,
+        "unitPrice": 1890
+      },
+      {
+        "sku": "TEA-GRN-200",
+        "description": "Green tea, 200 g",
+        "unit": "pack",
+        "quantity": 60,
+        "unitPrice": 620
+      }
+    ],
+    "total": 127920
+  },
+  {
+    "poNumber": "PO-LT-0003",
+    "supplierId": "SUP-LT-03",
+    "orderDate": "2026-10-08",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "HW-NAIL-1",
+        "description": "Wire nails, 1 kg box",
+        "unit": "box",
+        "quantity": 200,
+        "unitPrice": 540
+      },
+      {
+        "sku": "HW-PADL-40",
+        "description": "Padlock, 40 mm",
+        "unit": "carton of 12",
+        "quantity": 10,
+        "unitPrice": 3600
+      }
+    ],
+    "total": 144000
+  },
+  {
+    "poNumber": "PO-LT-0004",
+    "supplierId": "SUP-LT-04",
+    "orderDate": "2026-10-11",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "DRY-MLK-1",
+        "description": "UHT milk, 1 L",
+        "unit": "carton of 12",
+        "quantity": 40,
+        "unitPrice": 3240
+      },
+      {
+        "sku": "DRY-YOG-1",
+        "description": "Yogurt, 1 kg tub",
+        "unit": "carton of 6",
+        "quantity": 30,
+        "unitPrice": 1680
+      }
+    ],
+    "total": 180000
+  },
+  {
+    "poNumber": "PO-LT-0005",
+    "supplierId": "SUP-LT-04",
+    "orderDate": "2026-10-18",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "DRY-MLK-1",
+        "description": "UHT milk, 1 L",
+        "unit": "carton of 12",
+        "quantity": 50,
+        "unitPrice": 3240
+      }
+    ],
+    "total": 162000
+  },
+  {
+    "poNumber": "PO-LT-0006",
+    "supplierId": "SUP-LT-02",
+    "orderDate": "2026-10-21",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "TEA-BLK-950",
+        "description": "Black tea, 950 g",
+        "unit": "pack",
+        "quantity": 60,
+        "unitPrice": 1890
+      },
+      {
+        "sku": "TEA-GRN-200",
+        "description": "Green tea, 200 g",
+        "unit": "pack",
+        "quantity": 80,
+        "unitPrice": 620
+      }
+    ],
+    "total": 163000
+  },
+  {
+    "poNumber": "PO-LT-0007",
+    "supplierId": "SUP-LT-01",
+    "orderDate": "2026-10-27",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "FLR-ATA-10",
+        "description": "Chakki atta, 10 kg bag",
+        "unit": "bag",
+        "quantity": 150,
+        "unitPrice": 1480
+      }
+    ],
+    "total": 222000
+  },
+  {
+    "poNumber": "PO-LT-0008",
+    "supplierId": "SUP-LT-03",
+    "orderDate": "2026-11-01",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "HW-NAIL-1",
+        "description": "Wire nails, 1 kg box",
+        "unit": "box",
+        "quantity": 300,
+        "unitPrice": 540
+      },
+      {
+        "sku": "HW-PADL-40",
+        "description": "Padlock, 40 mm",
+        "unit": "carton of 12",
+        "quantity": 12,
+        "unitPrice": 3600
+      }
+    ],
+    "total": 205200
+  },
+  {
+    "poNumber": "PO-LT-0009",
+    "supplierId": "SUP-LT-04",
+    "orderDate": "2026-11-04",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "DRY-YOG-1",
+        "description": "Yogurt, 1 kg tub",
+        "unit": "carton of 6",
+        "quantity": 40,
+        "unitPrice": 1680
+      }
+    ],
+    "total": 67200
+  },
+  {
+    "poNumber": "PO-LT-0010",
+    "supplierId": "SUP-LT-01",
+    "orderDate": "2026-11-10",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "FLR-MDA-50",
+        "description": "Maida, 50 kg bag",
+        "unit": "bag",
+        "quantity": 25,
+        "unitPrice": 6900
+      }
+    ],
+    "total": 172500
+  },
+  {
+    "poNumber": "PO-LT-0011",
+    "supplierId": "SUP-LT-02",
+    "orderDate": "2026-11-14",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "TEA-BLK-950",
+        "description": "Black tea, 950 g",
+        "unit": "pack",
+        "quantity": 36,
+        "unitPrice": 1890
+      }
+    ],
+    "total": 68040
+  },
+  {
+    "poNumber": "PO-LT-0012",
+    "supplierId": "SUP-LT-03",
+    "orderDate": "2026-11-19",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "HW-PADL-40",
+        "description": "Padlock, 40 mm",
+        "unit": "carton of 12",
+        "quantity": 8,
+        "unitPrice": 3600
+      }
+    ],
+    "total": 28800
+  },
+  {
+    "poNumber": "PO-LT-0013",
+    "supplierId": "SUP-LT-04",
+    "orderDate": "2026-11-22",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "DRY-MLK-1",
+        "description": "UHT milk, 1 L",
+        "unit": "carton of 12",
+        "quantity": 45,
+        "unitPrice": 3240
+      },
+      {
+        "sku": "DRY-YOG-1",
+        "description": "Yogurt, 1 kg tub",
+        "unit": "carton of 6",
+        "quantity": 20,
+        "unitPrice": 1680
+      }
+    ],
+    "total": 179400
+  }
+]

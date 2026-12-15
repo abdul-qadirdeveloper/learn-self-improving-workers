@@ -1,0 +1,26 @@
+[
+  {
+    "supplierId": "SUP-LT-01",
+    "name": "Punjab Flour Mills",
+    "city": "Faisalabad",
+    "paymentTermsDays": 30
+  },
+  {
+    "supplierId": "SUP-LT-02",
+    "name": "Shalimar Tea House",
+    "city": "Lahore",
+    "paymentTermsDays": 15
+  },
+  {
+    "supplierId": "SUP-LT-03",
+    "name": "Anarkali Hardware Supply",
+    "city": "Lahore",
+    "paymentTermsDays": 45
+  },
+  {
+    "supplierId": "SUP-LT-04",
+    "name": "Gulberg Dairy",
+    "city": "Lahore",
+    "paymentTermsDays": 7
+  }
+]

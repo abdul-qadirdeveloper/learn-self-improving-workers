@@ -1,0 +1,186 @@
+[
+  {
+    "receiptNumber": "GR-LT-0001",
+    "poNumber": "PO-LT-0001",
+    "supplierId": "SUP-LT-01",
+    "receivedDate": "2026-10-04",
+    "lines": [
+      {
+        "sku": "FLR-ATA-10",
+        "quantityReceived": 120
+      },
+      {
+        "sku": "FLR-MDA-50",
+        "quantityReceived": 20
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0002",
+    "poNumber": "PO-LT-0002",
+    "supplierId": "SUP-LT-02",
+    "receivedDate": "2026-10-06",
+    "lines": [
+      {
+        "sku": "TEA-BLK-950",
+        "quantityReceived": 48
+      },
+      {
+        "sku": "TEA-GRN-200",
+        "quantityReceived": 60
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0003",
+    "poNumber": "PO-LT-0003",
+    "supplierId": "SUP-LT-03",
+    "receivedDate": "2026-10-14",
+    "lines": [
+      {
+        "sku": "HW-NAIL-1",
+        "quantityReceived": 200
+      },
+      {
+        "sku": "HW-PADL-40",
+        "quantityReceived": 10
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0004",
+    "poNumber": "PO-LT-0004",
+    "supplierId": "SUP-LT-04",
+    "receivedDate": "2026-10-12",
+    "lines": [
+      {
+        "sku": "DRY-MLK-1",
+        "quantityReceived": 40
+      },
+      {
+        "sku": "DRY-YOG-1",
+        "quantityReceived": 30
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0005",
+    "poNumber": "PO-LT-0005",
+    "supplierId": "SUP-LT-04",
+    "receivedDate": "2026-10-19",
+    "lines": [
+      {
+        "sku": "DRY-MLK-1",
+        "quantityReceived": 49
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0006",
+    "poNumber": "PO-LT-0006",
+    "supplierId": "SUP-LT-02",
+    "receivedDate": "2026-10-24",
+    "lines": [
+      {
+        "sku": "TEA-BLK-950",
+        "quantityReceived": 60
+      },
+      {
+        "sku": "TEA-GRN-200",
+        "quantityReceived": 80
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0007",
+    "poNumber": "PO-LT-0007",
+    "supplierId": "SUP-LT-01",
+    "receivedDate": "2026-10-30",
+    "lines": [
+      {
+        "sku": "FLR-ATA-10",
+        "quantityReceived": 150
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0008",
+    "poNumber": "PO-LT-0008",
+    "supplierId": "SUP-LT-03",
+    "receivedDate": "2026-11-08",
+    "lines": [
+      {
+        "sku": "HW-NAIL-1",
+        "quantityReceived": 240
+      },
+      {
+        "sku": "HW-PADL-40",
+        "quantityReceived": 12
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0009",
+    "poNumber": "PO-LT-0009",
+    "supplierId": "SUP-LT-04",
+    "receivedDate": "2026-11-05",
+    "lines": [
+      {
+        "sku": "DRY-YOG-1",
+        "quantityReceived": 40
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0010",
+    "poNumber": "PO-LT-0010",
+    "supplierId": "SUP-LT-01",
+    "receivedDate": "2026-11-13",
+    "lines": [
+      {
+        "sku": "FLR-MDA-50",
+        "quantityReceived": 25
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0011",
+    "poNumber": "PO-LT-0011",
+    "supplierId": "SUP-LT-02",
+    "receivedDate": "2026-11-17",
+    "lines": [
+      {
+        "sku": "TEA-BLK-950",
+        "quantityReceived": 36
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0012",
+    "poNumber": "PO-LT-0012",
+    "supplierId": "SUP-LT-03",
+    "receivedDate": "2026-11-26",
+    "lines": [
+      {
+        "sku": "HW-PADL-40",
+        "quantityReceived": 8
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-LT-0013",
+    "poNumber": "PO-LT-0013",
+    "supplierId": "SUP-LT-04",
+    "receivedDate": "2026-11-23",
+    "lines": [
+      {
+        "sku": "DRY-MLK-1",
+        "quantityReceived": 45
+      },
+      {
+        "sku": "DRY-YOG-1",
+        "quantityReceived": 20
+      }
+    ]
+  }
+]

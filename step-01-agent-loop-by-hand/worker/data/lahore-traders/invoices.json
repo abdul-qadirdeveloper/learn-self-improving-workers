@@ -1,0 +1,301 @@
+[
+  {
+    "invoiceNumber": "PFM-30117",
+    "supplierId": "SUP-LT-01",
+    "poNumber": "PO-LT-0001",
+    "invoiceDate": "2026-10-05",
+    "currency": "PKR",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "FLR-ATA-10",
+        "description": "Chakki atta, 10 kg bag",
+        "quantity": 120,
+        "unitPrice": 1480
+      },
+      {
+        "sku": "FLR-MDA-50",
+        "description": "Maida, 50 kg bag",
+        "quantity": 20,
+        "unitPrice": 6900
+      }
+    ],
+    "total": 315600
+  },
+  {
+    "invoiceNumber": "STH-0418",
+    "supplierId": "SUP-LT-02",
+    "poNumber": "PO-LT-0002",
+    "invoiceDate": "2026-10-07",
+    "currency": "PKR",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "TEA-BLK-950",
+        "description": "Black tea, 950 g",
+        "quantity": 48,
+        "unitPrice": 1890
+      },
+      {
+        "sku": "TEA-GRN-200",
+        "description": "Green tea, 200 g",
+        "quantity": 60,
+        "unitPrice": 620
+      }
+    ],
+    "total": 127920
+  },
+  {
+    "invoiceNumber": "AHS-INV-1182",
+    "supplierId": "SUP-LT-03",
+    "poNumber": "PO-LT-0003",
+    "invoiceDate": "2026-10-15",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "HW-NAIL-1",
+        "description": "Wire nails, 1 kg box",
+        "quantity": 200,
+        "unitPrice": 540
+      },
+      {
+        "sku": "HW-PADL-40",
+        "description": "Padlock, 40 mm",
+        "quantity": 10,
+        "unitPrice": 3600
+      }
+    ],
+    "total": 144000
+  },
+  {
+    "invoiceNumber": "GD-26-311",
+    "supplierId": "SUP-LT-04",
+    "poNumber": "PO-LT-0004",
+    "invoiceDate": "2026-10-13",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "DRY-MLK-1",
+        "description": "UHT milk, 1 L",
+        "quantity": 40,
+        "unitPrice": 3240
+      },
+      {
+        "sku": "DRY-YOG-1",
+        "description": "Yogurt, 1 kg tub",
+        "quantity": 30,
+        "unitPrice": 1680
+      }
+    ],
+    "total": 180000
+  },
+  {
+    "invoiceNumber": "GD-26-342",
+    "supplierId": "SUP-LT-04",
+    "poNumber": "PO-LT-0005",
+    "invoiceDate": "2026-10-20",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "DRY-MLK-1",
+        "description": "UHT milk, 1 L",
+        "quantity": 50,
+        "unitPrice": 3240
+      }
+    ],
+    "total": 162000
+  },
+  {
+    "invoiceNumber": "STH-0452",
+    "supplierId": "SUP-LT-02",
+    "poNumber": "PO-LT-0006",
+    "invoiceDate": "2026-10-25",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "TEA-BLK-950",
+        "description": "Black tea, 950 g",
+        "quantity": 60,
+        "unitPrice": 1890
+      },
+      {
+        "sku": "TEA-GRN-200",
+        "description": "Green tea, 200 g",
+        "quantity": 80,
+        "unitPrice": 694
+      }
+    ],
+    "total": 168920
+  },
+  {
+    "invoiceNumber": "PFM-30202",
+    "supplierId": "SUP-LT-01",
+    "poNumber": "PO-LT-0007",
+    "invoiceDate": "2026-10-31",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "FLR-ATA-10",
+        "description": "Chakki atta, 10 kg bag",
+        "quantity": 150,
+        "unitPrice": 1480
+      }
+    ],
+    "total": 222000
+  },
+  {
+    "invoiceNumber": "PFM-30219",
+    "supplierId": "SUP-LT-01",
+    "poNumber": "PO-LT-0007",
+    "invoiceDate": "2026-11-07",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "FLR-ATA-10",
+        "description": "Chakki atta, 10 kg bag",
+        "quantity": 150,
+        "unitPrice": 1480
+      }
+    ],
+    "total": 222000
+  },
+  {
+    "invoiceNumber": "AHS-INV-1209",
+    "supplierId": "SUP-LT-03",
+    "poNumber": "PO-LT-0008",
+    "invoiceDate": "2026-11-09",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "HW-NAIL-1",
+        "description": "Wire nails, 1 kg box",
+        "quantity": 300,
+        "unitPrice": 540
+      },
+      {
+        "sku": "HW-PADL-40",
+        "description": "Padlock, 40 mm",
+        "quantity": 12,
+        "unitPrice": 3600
+      }
+    ],
+    "total": 205200
+  },
+  {
+    "invoiceNumber": "GD-26-377",
+    "supplierId": "SUP-LT-04",
+    "poNumber": "PO-LT-0009",
+    "invoiceDate": "2026-11-06",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "DRY-YOG-1",
+        "description": "Yogurt, 1 kg tub",
+        "quantity": 40,
+        "unitPrice": 1680
+      }
+    ],
+    "total": 67200
+  },
+  {
+    "invoiceNumber": "PFM-30266",
+    "supplierId": "SUP-LT-01",
+    "poNumber": "PO-LT-0010",
+    "invoiceDate": "2026-11-14",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "FLR-MDA-50",
+        "description": "Maida, 50 kg bag",
+        "quantity": 25,
+        "unitPrice": 6900
+      }
+    ],
+    "total": 172500
+  },
+  {
+    "invoiceNumber": "STH-0489",
+    "supplierId": "SUP-LT-02",
+    "poNumber": "PO-LT-0011",
+    "invoiceDate": "2026-11-18",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "TEA-BLK-950",
+        "description": "Black tea, 950 g",
+        "quantity": 36,
+        "unitPrice": 1890
+      }
+    ],
+    "total": 68040
+  },
+  {
+    "invoiceNumber": "AHS-INV-1241",
+    "supplierId": "SUP-LT-03",
+    "poNumber": "PO-LT-0012",
+    "invoiceDate": "2026-11-27",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "HW-PADL-40",
+        "description": "Padlock, 40 mm",
+        "quantity": 8,
+        "unitPrice": 3600
+      }
+    ],
+    "total": 28800
+  },
+  {
+    "invoiceNumber": "GD-26-405",
+    "supplierId": "SUP-LT-04",
+    "poNumber": "PO-LT-0013",
+    "invoiceDate": "2026-11-24",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "DRY-MLK-1",
+        "description": "UHT milk, 1 L",
+        "quantity": 45,
+        "unitPrice": 3240
+      },
+      {
+        "sku": "DRY-YOG-1",
+        "description": "Yogurt, 1 kg tub",
+        "quantity": 20,
+        "unitPrice": 1680
+      }
+    ],
+    "total": 179400
+  },
+  {
+    "invoiceNumber": "GD-RTN-0019",
+    "supplierId": "SUP-LT-04",
+    "poNumber": null,
+    "invoiceDate": "2026-11-26",
+    "currency": "PKR",
+    "status": "open",
+    "documentTitle": "Gulberg Dairy - Return Note / Less Payment",
+    "note": "2 cartons yogurt expired on arrival (ref GD-26-377). Less this amount from our account.",
+    "lines": [
+      {
+        "sku": "DRY-YOG-1",
+        "description": "Yogurt, 1 kg tub, expired, returned",
+        "quantity": -2,
+        "unitPrice": 1680
+      }
+    ],
+    "total": -3360
+  }
+]

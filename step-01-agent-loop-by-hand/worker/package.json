@@ -1,0 +1,26 @@
+{
+  "name": "lsiw-step-01-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Step 01: Stockroom's AP desk worker, the agent loop by hand",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "triage": "tsx src/triage.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "18.0.10",
+    "openai": "7.74.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

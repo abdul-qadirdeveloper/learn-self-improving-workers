@@ -1,0 +1,259 @@
+[
+  {
+    "poNumber": "PO-KF-0001",
+    "supplierId": "SUP-KF-01",
+    "orderDate": "2026-10-02",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "RICE-BAS-25",
+        "description": "Basmati rice, 25 kg bag",
+        "unit": "bag",
+        "quantity": 40,
+        "unitPrice": 9800
+      },
+      {
+        "sku": "RICE-SEL-25",
+        "description": "Sella rice, 25 kg bag",
+        "unit": "bag",
+        "quantity": 20,
+        "unitPrice": 7600
+      }
+    ],
+    "total": 544000
+  },
+  {
+    "poNumber": "PO-KF-0002",
+    "supplierId": "SUP-KF-02",
+    "orderDate": "2026-10-05",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "SPC-CHL-1",
+        "description": "Red chilli powder, 1 kg",
+        "unit": "pack",
+        "quantity": 60,
+        "unitPrice": 1450
+      },
+      {
+        "sku": "SPC-HLD-1",
+        "description": "Turmeric powder, 1 kg",
+        "unit": "pack",
+        "quantity": 40,
+        "unitPrice": 1100
+      }
+    ],
+    "total": 131000
+  },
+  {
+    "poNumber": "PO-KF-0003",
+    "supplierId": "SUP-KF-03",
+    "orderDate": "2026-10-10",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "PKG-BOX-M",
+        "description": "Corrugated carton, medium",
+        "unit": "carton",
+        "quantity": 500,
+        "unitPrice": 85
+      },
+      {
+        "sku": "PKG-POUCH-1",
+        "description": "Stand-up pouch, 1 kg",
+        "unit": "pack of 100",
+        "quantity": 10,
+        "unitPrice": 2400
+      }
+    ],
+    "total": 66500
+  },
+  {
+    "poNumber": "PO-KF-0004",
+    "supplierId": "SUP-KF-04",
+    "orderDate": "2026-10-12",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "OIL-CAN-16",
+        "description": "Cooking oil, 16 L tin",
+        "unit": "tin",
+        "quantity": 30,
+        "unitPrice": 8900
+      },
+      {
+        "sku": "OIL-GHE-5",
+        "description": "Banaspati ghee, 5 kg tin",
+        "unit": "tin",
+        "quantity": 50,
+        "unitPrice": 3150
+      }
+    ],
+    "total": 424500
+  },
+  {
+    "poNumber": "PO-KF-0005",
+    "supplierId": "SUP-KF-01",
+    "orderDate": "2026-10-20",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "RICE-BAS-25",
+        "description": "Basmati rice, 25 kg bag",
+        "unit": "bag",
+        "quantity": 50,
+        "unitPrice": 9800
+      }
+    ],
+    "total": 490000
+  },
+  {
+    "poNumber": "PO-KF-0006",
+    "supplierId": "SUP-KF-02",
+    "orderDate": "2026-10-22",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "SPC-CHL-1",
+        "description": "Red chilli powder, 1 kg",
+        "unit": "pack",
+        "quantity": 80,
+        "unitPrice": 1450
+      },
+      {
+        "sku": "SPC-GRM-500",
+        "description": "Garam masala, 500 g",
+        "unit": "pack",
+        "quantity": 30,
+        "unitPrice": 950
+      }
+    ],
+    "total": 144500
+  },
+  {
+    "poNumber": "PO-KF-0007",
+    "supplierId": "SUP-KF-03",
+    "orderDate": "2026-10-28",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "PKG-BOX-M",
+        "description": "Corrugated carton, medium",
+        "unit": "carton",
+        "quantity": 800,
+        "unitPrice": 85
+      }
+    ],
+    "total": 68000
+  },
+  {
+    "poNumber": "PO-KF-0008",
+    "supplierId": "SUP-KF-04",
+    "orderDate": "2026-11-02",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "OIL-CAN-16",
+        "description": "Cooking oil, 16 L tin",
+        "unit": "tin",
+        "quantity": 40,
+        "unitPrice": 8900
+      }
+    ],
+    "total": 356000
+  },
+  {
+    "poNumber": "PO-KF-0009",
+    "supplierId": "SUP-KF-01",
+    "orderDate": "2026-11-05",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "RICE-SEL-25",
+        "description": "Sella rice, 25 kg bag",
+        "unit": "bag",
+        "quantity": 30,
+        "unitPrice": 7600
+      }
+    ],
+    "total": 228000
+  },
+  {
+    "poNumber": "PO-KF-0010",
+    "supplierId": "SUP-KF-02",
+    "orderDate": "2026-11-08",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "SPC-HLD-1",
+        "description": "Turmeric powder, 1 kg",
+        "unit": "pack",
+        "quantity": 50,
+        "unitPrice": 1100
+      },
+      {
+        "sku": "SPC-GRM-500",
+        "description": "Garam masala, 500 g",
+        "unit": "pack",
+        "quantity": 40,
+        "unitPrice": 950
+      }
+    ],
+    "total": 93000
+  },
+  {
+    "poNumber": "PO-KF-0011",
+    "supplierId": "SUP-KF-03",
+    "orderDate": "2026-11-15",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "PKG-POUCH-1",
+        "description": "Stand-up pouch, 1 kg",
+        "unit": "pack of 100",
+        "quantity": 15,
+        "unitPrice": 2400
+      }
+    ],
+    "total": 36000
+  },
+  {
+    "poNumber": "PO-KF-0012",
+    "supplierId": "SUP-KF-04",
+    "orderDate": "2026-11-18",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "OIL-GHE-5",
+        "description": "Banaspati ghee, 5 kg tin",
+        "unit": "tin",
+        "quantity": 60,
+        "unitPrice": 3150
+      }
+    ],
+    "total": 189000
+  },
+  {
+    "poNumber": "PO-KF-0013",
+    "supplierId": "SUP-KF-01",
+    "orderDate": "2026-11-24",
+    "currency": "PKR",
+    "lines": [
+      {
+        "sku": "RICE-BAS-25",
+        "description": "Basmati rice, 25 kg bag",
+        "unit": "bag",
+        "quantity": 30,
+        "unitPrice": 9800
+      },
+      {
+        "sku": "RICE-SEL-25",
+        "description": "Sella rice, 25 kg bag",
+        "unit": "bag",
+        "quantity": 30,
+        "unitPrice": 7600
+      }
+    ],
+    "total": 522000
+  }
+]

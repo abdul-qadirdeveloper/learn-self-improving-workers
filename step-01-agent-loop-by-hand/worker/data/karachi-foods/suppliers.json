@@ -1,0 +1,26 @@
+[
+  {
+    "supplierId": "SUP-KF-01",
+    "name": "Indus Rice Mills",
+    "city": "Hyderabad",
+    "paymentTermsDays": 30
+  },
+  {
+    "supplierId": "SUP-KF-02",
+    "name": "Sindh Spice Co.",
+    "city": "Karachi",
+    "paymentTermsDays": 15
+  },
+  {
+    "supplierId": "SUP-KF-03",
+    "name": "Clifton Packaging",
+    "city": "Karachi",
+    "paymentTermsDays": 30
+  },
+  {
+    "supplierId": "SUP-KF-04",
+    "name": "Mehran Edible Oils",
+    "city": "Karachi",
+    "paymentTermsDays": 30
+  }
+]

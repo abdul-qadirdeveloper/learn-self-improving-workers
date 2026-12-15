@@ -1,0 +1,174 @@
+[
+  {
+    "receiptNumber": "GR-KF-0001",
+    "poNumber": "PO-KF-0001",
+    "supplierId": "SUP-KF-01",
+    "receivedDate": "2026-10-06",
+    "lines": [
+      {
+        "sku": "RICE-BAS-25",
+        "quantityReceived": 40
+      },
+      {
+        "sku": "RICE-SEL-25",
+        "quantityReceived": 20
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0002",
+    "poNumber": "PO-KF-0002",
+    "supplierId": "SUP-KF-02",
+    "receivedDate": "2026-10-08",
+    "lines": [
+      {
+        "sku": "SPC-CHL-1",
+        "quantityReceived": 60
+      },
+      {
+        "sku": "SPC-HLD-1",
+        "quantityReceived": 40
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0003",
+    "poNumber": "PO-KF-0003",
+    "supplierId": "SUP-KF-03",
+    "receivedDate": "2026-10-13",
+    "lines": [
+      {
+        "sku": "PKG-BOX-M",
+        "quantityReceived": 500
+      },
+      {
+        "sku": "PKG-POUCH-1",
+        "quantityReceived": 10
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0004",
+    "poNumber": "PO-KF-0004",
+    "supplierId": "SUP-KF-04",
+    "receivedDate": "2026-10-15",
+    "lines": [
+      {
+        "sku": "OIL-CAN-16",
+        "quantityReceived": 30
+      },
+      {
+        "sku": "OIL-GHE-5",
+        "quantityReceived": 50
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0005",
+    "poNumber": "PO-KF-0005",
+    "supplierId": "SUP-KF-01",
+    "receivedDate": "2026-10-24",
+    "lines": [
+      {
+        "sku": "RICE-BAS-25",
+        "quantityReceived": 50
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0006",
+    "poNumber": "PO-KF-0006",
+    "supplierId": "SUP-KF-02",
+    "receivedDate": "2026-10-25",
+    "lines": [
+      {
+        "sku": "SPC-CHL-1",
+        "quantityReceived": 72
+      },
+      {
+        "sku": "SPC-GRM-500",
+        "quantityReceived": 30
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0007",
+    "poNumber": "PO-KF-0007",
+    "supplierId": "SUP-KF-03",
+    "receivedDate": "2026-10-31",
+    "lines": [
+      {
+        "sku": "PKG-BOX-M",
+        "quantityReceived": 800
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0008",
+    "poNumber": "PO-KF-0008",
+    "supplierId": "SUP-KF-04",
+    "receivedDate": "2026-11-05",
+    "lines": [
+      {
+        "sku": "OIL-CAN-16",
+        "quantityReceived": 40
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0009",
+    "poNumber": "PO-KF-0009",
+    "supplierId": "SUP-KF-01",
+    "receivedDate": "2026-11-09",
+    "lines": [
+      {
+        "sku": "RICE-SEL-25",
+        "quantityReceived": 30
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0010",
+    "poNumber": "PO-KF-0010",
+    "supplierId": "SUP-KF-02",
+    "receivedDate": "2026-11-11",
+    "lines": [
+      {
+        "sku": "SPC-HLD-1",
+        "quantityReceived": 50
+      },
+      {
+        "sku": "SPC-GRM-500",
+        "quantityReceived": 40
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0011",
+    "poNumber": "PO-KF-0012",
+    "supplierId": "SUP-KF-04",
+    "receivedDate": "2026-11-21",
+    "lines": [
+      {
+        "sku": "OIL-GHE-5",
+        "quantityReceived": 60
+      }
+    ]
+  },
+  {
+    "receiptNumber": "GR-KF-0012",
+    "poNumber": "PO-KF-0013",
+    "supplierId": "SUP-KF-01",
+    "receivedDate": "2026-11-27",
+    "lines": [
+      {
+        "sku": "RICE-BAS-25",
+        "quantityReceived": 30
+      },
+      {
+        "sku": "RICE-SEL-25",
+        "quantityReceived": 30
+      }
+    ]
+  }
+]

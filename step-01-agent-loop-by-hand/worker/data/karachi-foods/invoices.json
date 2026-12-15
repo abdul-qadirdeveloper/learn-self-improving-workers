@@ -1,0 +1,301 @@
+[
+  {
+    "invoiceNumber": "IRM-5521",
+    "supplierId": "SUP-KF-01",
+    "poNumber": "PO-KF-0001",
+    "invoiceDate": "2026-10-07",
+    "currency": "PKR",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "RICE-BAS-25",
+        "description": "Basmati rice, 25 kg bag",
+        "quantity": 40,
+        "unitPrice": 9800
+      },
+      {
+        "sku": "RICE-SEL-25",
+        "description": "Sella rice, 25 kg bag",
+        "quantity": 20,
+        "unitPrice": 7600
+      }
+    ],
+    "total": 544000
+  },
+  {
+    "invoiceNumber": "SSC/26/0912",
+    "supplierId": "SUP-KF-02",
+    "poNumber": "PO-KF-0002",
+    "invoiceDate": "2026-10-09",
+    "currency": "PKR",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SPC-CHL-1",
+        "description": "Red chilli powder, 1 kg",
+        "quantity": 60,
+        "unitPrice": 1450
+      },
+      {
+        "sku": "SPC-HLD-1",
+        "description": "Turmeric powder, 1 kg",
+        "quantity": 40,
+        "unitPrice": 1100
+      }
+    ],
+    "total": 131000
+  },
+  {
+    "invoiceNumber": "CP-2210",
+    "supplierId": "SUP-KF-03",
+    "poNumber": "PO-KF-0003",
+    "invoiceDate": "2026-10-14",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "PKG-BOX-M",
+        "description": "Corrugated carton, medium",
+        "quantity": 500,
+        "unitPrice": 85
+      },
+      {
+        "sku": "PKG-POUCH-1",
+        "description": "Stand-up pouch, 1 kg",
+        "quantity": 10,
+        "unitPrice": 2400
+      }
+    ],
+    "total": 66500
+  },
+  {
+    "invoiceNumber": "MEO-7781",
+    "supplierId": "SUP-KF-04",
+    "poNumber": "PO-KF-0004",
+    "invoiceDate": "2026-10-16",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "OIL-CAN-16",
+        "description": "Cooking oil, 16 L tin",
+        "quantity": 30,
+        "unitPrice": 8900
+      },
+      {
+        "sku": "OIL-GHE-5",
+        "description": "Banaspati ghee, 5 kg tin",
+        "quantity": 50,
+        "unitPrice": 3150
+      }
+    ],
+    "total": 424500
+  },
+  {
+    "invoiceNumber": "IRM-5604",
+    "supplierId": "SUP-KF-01",
+    "poNumber": "PO-KF-0005",
+    "invoiceDate": "2026-10-25",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "RICE-BAS-25",
+        "description": "Basmati rice, 25 kg bag",
+        "quantity": 50,
+        "unitPrice": 10388
+      }
+    ],
+    "total": 519400
+  },
+  {
+    "invoiceNumber": "SSC/26/0977",
+    "supplierId": "SUP-KF-02",
+    "poNumber": "PO-KF-0006",
+    "invoiceDate": "2026-10-26",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "SPC-CHL-1",
+        "description": "Red chilli powder, 1 kg",
+        "quantity": 80,
+        "unitPrice": 1450
+      },
+      {
+        "sku": "SPC-GRM-500",
+        "description": "Garam masala, 500 g",
+        "quantity": 30,
+        "unitPrice": 950
+      }
+    ],
+    "total": 144500
+  },
+  {
+    "invoiceNumber": "CP-2251",
+    "supplierId": "SUP-KF-03",
+    "poNumber": "PO-KF-0007",
+    "invoiceDate": "2026-11-01",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "PKG-BOX-M",
+        "description": "Corrugated carton, medium",
+        "quantity": 800,
+        "unitPrice": 85
+      }
+    ],
+    "total": 68000
+  },
+  {
+    "invoiceNumber": "CP-2263",
+    "supplierId": "SUP-KF-03",
+    "poNumber": "PO-KF-0007",
+    "invoiceDate": "2026-11-08",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "PKG-BOX-M",
+        "description": "Corrugated carton, medium",
+        "quantity": 800,
+        "unitPrice": 85
+      }
+    ],
+    "total": 68000
+  },
+  {
+    "invoiceNumber": "MEO-7850",
+    "supplierId": "SUP-KF-04",
+    "poNumber": "PO-KF-0008",
+    "invoiceDate": "2026-11-06",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "OIL-CAN-16",
+        "description": "Cooking oil, 16 L tin",
+        "quantity": 40,
+        "unitPrice": 8935.6
+      }
+    ],
+    "total": 357424
+  },
+  {
+    "invoiceNumber": "IRM-5688",
+    "supplierId": "SUP-KF-01",
+    "poNumber": "PO-KF-0009",
+    "invoiceDate": "2026-11-10",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "RICE-SEL-25",
+        "description": "Sella rice, 25 kg bag",
+        "quantity": 30,
+        "unitPrice": 7600
+      }
+    ],
+    "total": 228000
+  },
+  {
+    "invoiceNumber": "SSC/26/1034",
+    "supplierId": "SUP-KF-02",
+    "poNumber": "PO-KF-0010",
+    "invoiceDate": "2026-11-12",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "SPC-HLD-1",
+        "description": "Turmeric powder, 1 kg",
+        "quantity": 50,
+        "unitPrice": 1100
+      },
+      {
+        "sku": "SPC-GRM-500",
+        "description": "Garam masala, 500 g",
+        "quantity": 40,
+        "unitPrice": 950
+      }
+    ],
+    "total": 93000
+  },
+  {
+    "invoiceNumber": "CP-2299",
+    "supplierId": "SUP-KF-03",
+    "poNumber": "PO-KF-0011",
+    "invoiceDate": "2026-11-17",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "PKG-POUCH-1",
+        "description": "Stand-up pouch, 1 kg",
+        "quantity": 15,
+        "unitPrice": 2400
+      }
+    ],
+    "total": 36000
+  },
+  {
+    "invoiceNumber": "MEO-7902",
+    "supplierId": "SUP-KF-04",
+    "poNumber": "PO-KF-0012",
+    "invoiceDate": "2026-11-22",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "OIL-GHE-5",
+        "description": "Banaspati ghee, 5 kg tin",
+        "quantity": 60,
+        "unitPrice": 3150
+      }
+    ],
+    "total": 189000
+  },
+  {
+    "invoiceNumber": "IRM-5741",
+    "supplierId": "SUP-KF-01",
+    "poNumber": "PO-KF-0013",
+    "invoiceDate": "2026-11-28",
+    "currency": "PKR",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "RICE-BAS-25",
+        "description": "Basmati rice, 25 kg bag",
+        "quantity": 30,
+        "unitPrice": 9800
+      },
+      {
+        "sku": "RICE-SEL-25",
+        "description": "Sella rice, 25 kg bag",
+        "quantity": 30,
+        "unitPrice": 7600
+      }
+    ],
+    "total": 522000
+  },
+  {
+    "invoiceNumber": "MEO-CA-0044",
+    "supplierId": "SUP-KF-04",
+    "poNumber": null,
+    "invoiceDate": "2026-11-25",
+    "currency": "PKR",
+    "status": "open",
+    "documentTitle": "CREDIT ADVICE (Mehran Edible Oils)",
+    "note": "Being amount adjusted against our bill MEO-7781 for 3 dented tins. Kindly deduct from next payment.",
+    "lines": [
+      {
+        "sku": "OIL-CAN-16",
+        "description": "Cooking oil, 16 L tin, dented, returned",
+        "quantity": -3,
+        "unitPrice": 8900
+      }
+    ],
+    "total": -26700
+  }
+]
