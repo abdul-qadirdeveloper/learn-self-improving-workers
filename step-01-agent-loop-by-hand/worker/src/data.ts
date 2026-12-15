@@ -75,8 +75,21 @@ export function listCompanies(dataDir = DEFAULT_DATA_DIR): string[] {
 }
 
 export function loadCompany(
-  _slug: string,
-  _options: { dataDir?: string; readJson?: ReadJson } = {},
+  slug: string,
+  options: { dataDir?: string; readJson?: ReadJson } = {},
 ): CompanyData {
-  throw new Error("Not implemented yet: written after the tests are reviewed.");
+  const dataDir = options.dataDir ?? DEFAULT_DATA_DIR;
+  const readJson = options.readJson ?? readJsonFromDisk;
+  // Only a known folder name is accepted, so "../lahore-traders" can't slip through.
+  if (!/^[a-z0-9-]+$/.test(slug) || !listCompanies(dataDir).includes(slug)) {
+    throw new Error(`Unknown company "${slug}". Known: ${listCompanies(dataDir).join(", ")}`);
+  }
+  const file = (name: string) => readJson(join(dataDir, slug, name));
+  return {
+    company: Company.parse(file("company.json")),
+    suppliers: z.array(Supplier).parse(file("suppliers.json")),
+    purchaseOrders: z.array(PurchaseOrder).parse(file("purchase-orders.json")),
+    goodsReceipts: z.array(GoodsReceipt).parse(file("goods-receipts.json")),
+    invoices: z.array(Invoice).parse(file("invoices.json")),
+  };
 }
