@@ -9,6 +9,8 @@ Made-up data for two Stockroom customers. Each company has its own folder, and t
 
 Each folder holds `company.json`, `suppliers.json` (4), `purchase-orders.json` (13), `goods-receipts.json` and `invoices.json` (15). Amounts are in PKR. An invoice with `"status": "paid"` is closed; the rest are open (13 open in each company). An invoice points to its purchase order by `poNumber`; a goods receipt points to the same `poNumber`.
 
+Each purchase order has a `status`: `closed` once it is fully invoiced and paid, otherwise `open`. In this data `PO-KF-0001`, `PO-KF-0002`, `PO-LT-0001` and `PO-LT-0002` are closed. An open invoice on a closed PO is one the worker should notice.
+
 ## Planted problems
 
 The worker should find these. Don't paste this list into the model's prompt: the point is to see whether the loop finds them from the data.

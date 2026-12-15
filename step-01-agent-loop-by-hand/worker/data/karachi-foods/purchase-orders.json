@@ -3,6 +3,7 @@
     "poNumber": "PO-KF-0001",
     "supplierId": "SUP-KF-01",
     "orderDate": "2026-10-02",
+    "status": "closed",
     "currency": "PKR",
     "lines": [
       {
@@ -26,6 +27,7 @@
     "poNumber": "PO-KF-0002",
     "supplierId": "SUP-KF-02",
     "orderDate": "2026-10-05",
+    "status": "closed",
     "currency": "PKR",
     "lines": [
       {
@@ -49,6 +51,7 @@
     "poNumber": "PO-KF-0003",
     "supplierId": "SUP-KF-03",
     "orderDate": "2026-10-10",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -72,6 +75,7 @@
     "poNumber": "PO-KF-0004",
     "supplierId": "SUP-KF-04",
     "orderDate": "2026-10-12",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -95,6 +99,7 @@
     "poNumber": "PO-KF-0005",
     "supplierId": "SUP-KF-01",
     "orderDate": "2026-10-20",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -111,6 +116,7 @@
     "poNumber": "PO-KF-0006",
     "supplierId": "SUP-KF-02",
     "orderDate": "2026-10-22",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -134,6 +140,7 @@
     "poNumber": "PO-KF-0007",
     "supplierId": "SUP-KF-03",
     "orderDate": "2026-10-28",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -150,6 +157,7 @@
     "poNumber": "PO-KF-0008",
     "supplierId": "SUP-KF-04",
     "orderDate": "2026-11-02",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -166,6 +174,7 @@
     "poNumber": "PO-KF-0009",
     "supplierId": "SUP-KF-01",
     "orderDate": "2026-11-05",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -182,6 +191,7 @@
     "poNumber": "PO-KF-0010",
     "supplierId": "SUP-KF-02",
     "orderDate": "2026-11-08",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -205,6 +215,7 @@
     "poNumber": "PO-KF-0011",
     "supplierId": "SUP-KF-03",
     "orderDate": "2026-11-15",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -221,6 +232,7 @@
     "poNumber": "PO-KF-0012",
     "supplierId": "SUP-KF-04",
     "orderDate": "2026-11-18",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
@@ -237,6 +249,7 @@
     "poNumber": "PO-KF-0013",
     "supplierId": "SUP-KF-01",
     "orderDate": "2026-11-24",
+    "status": "open",
     "currency": "PKR",
     "lines": [
       {
