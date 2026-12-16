@@ -15,7 +15,7 @@ It is your hands-on preparation for the rest of **CCDV-F** (Claude Certified Dev
 
 This bootcamp is the hands-on companion to the book [The AI Agent Factory, Second Edition](https://agentfactory.panaversity.org/). **You learn by building.** The book teaches the concepts, and this bootcamp is where you practise them: every step ends with something you build, run and test yourself. Each step's README starts with a **Learn first** section that links the book lessons to study first. Those lessons come from **Chapters 21 to 31** of the book, the second half of [Part III, Building AI Workers](https://agentfactory.panaversity.org/building-ai-workers/overview/). All of these chapters are published, and each step also links the official docs it needs.
 
-> **🎓 Taking this bootcamp in a class? Start with the [Student Guide](docs/student-guide.md).** It explains how the classes work and, for each of the 20 classes, what you will be able to do, what you build, what happens in class and at home, and what to read before the next class.
+> **🎓 Taking this bootcamp in a class?** Two pages, two jobs. At the start of the semester, set up with the **[Student Guide](docs/student-guide.md#start-here-at-the-start-of-the-semester)**: what you need, Step 00 and the two bootcamp skills, how classes work, the free route, the fast track, grading and the rules. Every week after that, work from **[Your class, week by week](docs/classes/README.md)** and the class's workspace: the reading before class, a 3-hour plan, today's prompts copied from the steps, and the home work. The [semester edition](docs/semester-edition.md) has the timetable of the 20 classes. In a class you submit after each milestone; on your own, you submit once at the end.
 
 ## The big idea: outcome as a service
 
@@ -138,6 +138,15 @@ This bootcamp follows the **[Panaversity AI Method](docs/panaversity-ai-method.m
 6. **Least access.** Let routine step commands run under narrow permissions, approve anything sensitive yourself, and refuse every `git push`. You don't type Cloudflare commands: Claude runs them, and you approve and question each one ([Let Claude Run the Cloudflare CLI](docs/cloudflare-cli-with-your-agent.md), with setups for Claude, Codex and OpenCode and prompts that teach each command). Keep keys in `.env` and `.dev.vars`, never in a prompt. Your worker gets the same rule in step 12.
 7. **Improve, then check and commit.** Run the step's tests and checklist, grade the work out of 10 with evidence, and improve it in rounds toward 9.5 (the [Dr. Gilsdorf method](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-we-improve-the-work)). A failed test or a cross-tenant leak means the step isn't done, whatever the grade says. For milestone steps, get a second AI's independent review.
 
+### Your two bootcamp skills
+
+Two skills are the bootcamp's own, made for these steps. Add them to your Claude account in Step 00: upload the zips in [`skills/`](skills/) under **Customize → Skills**. (They are also in `.claude/skills/`, so the Code tab and cloud sessions have them already.)
+
+- **work-checker** checks a step before you commit it. Code checks the files and run evidence the step asks for, `NOTES.md` (your route and hours, the Decisions table, the practice record and the reflection), that your design call was committed before the code that builds it, secrets, what must never be committed and the bootcamp's stack, tenancy and safety rules, and, in your project thread, runs the typecheck, the tests and the architecture check (and the eval, if you ask, because it spends), and calls your deployed connector as a stranger would, to see that it refuses anyone who hasn't signed in, and checks that your portal answers. Then Claude reviews the step's submission checklist against your files and gives you leads with quotes. It never fixes your work or grades it. In the step's thread: `Use the work-checker skill to check my step 07 before I commit.` ([how it works](docs/work-checker.md))
+- **practice-questions** asks you a step's or a class's practice questions one at a time, gives the verdict only after you answer, explains why, and answers your questions; it also brings in the book's own lesson quizzes and can write new questions. It can also run step 28's Mock A and Mock B as timed 120-minute sittings with no help until the end (or you sit them on paper), but never the book's sample exam. In the chat tab: `Practice questions for step 7.` ([how it works](docs/practice-questions.md))
+
+Practice questions read the book from its website, so in **Settings → Capabilities**, allow network access for code with `agentfactory.panaversity.org` among the allowed domains (or all domains).
+
 ### Set up: fork, clone and sync
 
 > ⛔ **Do not open pull requests to this repository.** Your work stays in your fork, and you submit through the submission form (see [SUBMITTING.md](SUBMITTING.md)).
@@ -214,8 +223,8 @@ At the end of each building milestone (steps 4, 7, 11, 16, 20 and 25) you record
 2. Read the **Learn first** lessons.
 3. Paste the prompts in order. Let Claude plan before it writes code, and review what it proposes.
 4. Run the step's tests and its eval, and check every item in its submission checklist.
-5. Answer the step's **practice questions** on your own, without AI, then open the answers and record your score, and the domain and book section of each miss, in `NOTES.md`.
-6. Review the diff, then commit, tag and push it yourself in GitHub Desktop.
+5. Answer the step's **practice questions** on your own, without AI, then open the answers and record your score, and the domain and book section of each miss, in `NOTES.md`. Or let the [practice-questions skill](docs/practice-questions.md) ask them one at a time: you answer first, then it marks your answer from the key and explains it.
+6. Check the step with the [work-checker skill](docs/work-checker.md) in its thread, then review the diff, and commit, tag and push it yourself in GitHub Desktop.
 
 ## Official documentation
 
@@ -266,7 +275,7 @@ Pick the route that fits your goal:
 | 1 | [Put AI Workers to Work: The CCAO-F Bootcamp](https://github.com/panaversity/learn-ai-at-work) | Anyone, with no AI, coding or GitHub experience | Manage AI Workers: brief them, check their work, and sign before anything leaves the company | PCAO-F, then CCAO-F |
 | 2 | [Build and Sell MCP Apps: The CCDV-F Bootcamp Part I](https://github.com/panaversity/learn-mcp) | Builders, after PCAO-F | Build multi-tenant remote MCP servers and apps for Claude and ChatGPT | PCDV-F, then CCDV-F |
 | 3 | **Build and Sell Self Improving AI Workers: The CCDV-F Bootcamp Part II** (you are here) | Builders, after Part I | Build AI Workers that hold a role, improve from feedback and are sold by the work they do | PCDV-F, then CCDV-F |
-| 4 | [The AI-Native Founders Academy: Build a Universal AI Application, Become a One-Person Unicorn](https://github.com/panaversity/learn-ai-native-startup) | Founders, alone or as a founding pair; needs no other program first | A structured venture-building academy for the AI Worker economy: take your own startup from idea to a company that runs without you | PCSF-F |
+| 4 | [The AI-Native Founders Academy: Build a Universal AI Application, Become an FDE or a One-Person Unicorn](https://github.com/panaversity/learn-ai-native-startup) | Founders, alone or as a founding pair; needs no other program first | A structured venture-building academy for the AI Worker economy: take your own startup from idea to a company that runs without you | PCSF-F |
 | 5 | [Build Serverless Ambient AI Workers: Keep the Worker, Change the Model (The AI-Native Founders Academy Part II)](https://github.com/panaversity/learn-ambient-ai-workers) | Founders after the Academy, or builders after bootcamp 3 and the book's Labs 33 and 34 | Make the Ledger Desk worker ambient: it holds standing duties, acts on its own only where the owner has allowed it, has its own identity, browser and computer, keeps every rule when its model changes, and is benchmarked honestly against the market's reference product | PCSF-F (Domain 9) |
 | 6 | [Build Composable AI Workers: Run Anywhere, Connect to Anyone (The AI-Native Founders Academy Part III)](https://github.com/panaversity/learn-composable-ai-workers) | Graduates of the Academy Part II | Take the ambient worker apart into bricks with contracts you own, run it on a Claude or an open runtime proved with the same golden set, connect it to other workers and to another company's agent over A2A, reach people on WhatsApp, take and make payments through agents, and hand it over to a client | PCSF-P |
 
@@ -280,7 +289,7 @@ Most AI courses teach you to build agents. *The AI Agent Factory* teaches you to
 | --- | --- | --- | --- |
 | 1 | **Build what AI Workers use.** | MCP Apps on Cloudflare | [Build and Sell MCP Apps: The CCDV-F Bootcamp Part I](https://github.com/panaversity/learn-mcp) |
 | 2 | **Build AI Workers for enterprises.** | Claude Managed Agents | **Build and Sell Self Improving AI Workers: The CCDV-F Bootcamp Part II** (you are here) |
-| 3 | **Build your own AI-native services company.** | Cloudflare and Pi Durable | [The AI-Native Founders Academy: Build a Universal AI Application, Become a One-Person Unicorn](https://github.com/panaversity/learn-ai-native-startup) |
+| 3 | **Build your own AI-native services company.** | Cloudflare and Pi Durable | [The AI-Native Founders Academy: Build a Universal AI Application, Become an FDE or a One-Person Unicorn](https://github.com/panaversity/learn-ai-native-startup) |
 
 **Going further on track 3, and joining tracks 2 and 3:** bootcamp 5 makes the Academy's worker ambient and free of any one model, and bootcamp 6 shows that a worker on Claude runtimes and one on an open stack are mostly the same bricks. You are on track 2.
 
